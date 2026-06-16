@@ -1,0 +1,1196 @@
+```html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>소담반상 코너특화교육 안내문</title>
+  <style>
+    :root {
+      --navy: #17324d;
+      --navy-soft: #244a6b;
+      --sky: #dceef8;
+      --sky-deep: #b9dced;
+      --brown: #7a5738;
+      --gold: #b88a3b;
+      --gold-soft: #f3e7cf;
+      --cream: #fbf7ef;
+      --paper: #ffffff;
+      --ink: #1f2933;
+      --muted: #64748b;
+      --line: #d9e2ec;
+      --shadow: 0 14px 34px rgba(23, 50, 77, 0.1);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(220, 238, 248, 0.75), transparent 34rem),
+        linear-gradient(180deg, #fffaf1 0%, #f7fbfd 45%, #fbf7ef 100%);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .document {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 40px 0 64px;
+    }
+
+    .page {
+      position: relative;
+      margin: 0 0 36px;
+      padding: 42px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(217, 226, 236, 0.9);
+      border-radius: 30px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .page::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 8px;
+      background: linear-gradient(90deg, var(--navy), var(--gold), var(--sky-deep));
+    }
+
+    .page-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      align-items: flex-start;
+      margin-bottom: 30px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 10px;
+      color: var(--brown);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      line-height: 1.25;
+      color: var(--navy);
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 4.3rem);
+      letter-spacing: -0.055em;
+    }
+
+    h2 {
+      font-size: clamp(1.55rem, 2.6vw, 2.25rem);
+      letter-spacing: -0.035em;
+    }
+
+    h3 {
+      font-size: 1.18rem;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .page-label {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 92px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.9rem;
+      letter-spacing: 0.04em;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.8fr);
+      gap: 24px;
+      align-items: stretch;
+      margin-bottom: 28px;
+    }
+
+    .hero-main {
+      position: relative;
+      padding: clamp(28px, 5vw, 48px);
+      border-radius: var(--radius-lg);
+      background:
+        linear-gradient(135deg, rgba(23, 50, 77, 0.96), rgba(36, 74, 107, 0.9)),
+        linear-gradient(45deg, transparent, rgba(184, 138, 59, 0.22));
+      color: #fff;
+      overflow: hidden;
+    }
+
+    .hero-main::after {
+      content: "";
+      position: absolute;
+      right: -70px;
+      bottom: -80px;
+      width: 250px;
+      height: 250px;
+      border: 34px solid rgba(243, 231, 207, 0.17);
+      border-radius: 50%;
+    }
+
+    .hero-main .eyebrow,
+    .hero-main h1,
+    .hero-main p {
+      position: relative;
+      z-index: 1;
+      color: #fff;
+    }
+
+    .hero-main .eyebrow {
+      color: var(--gold-soft);
+    }
+
+    .hero-main .eyebrow::before {
+      background: var(--gold-soft);
+    }
+
+    .hero-desc {
+      max-width: 720px;
+      margin-top: 18px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1.06rem;
+    }
+
+    .hero-side {
+      display: grid;
+      gap: 14px;
+    }
+
+    .info-card,
+    .card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: var(--paper);
+      box-shadow: 0 10px 24px rgba(23, 50, 77, 0.06);
+    }
+
+    .info-card {
+      padding: 22px;
+    }
+
+    .info-card strong {
+      display: block;
+      color: var(--navy);
+      font-size: 0.9rem;
+      margin-bottom: 5px;
+    }
+
+    .info-card span {
+      display: block;
+      color: var(--ink);
+      font-size: 1.14rem;
+      font-weight: 800;
+    }
+
+    .info-card.highlight {
+      background: linear-gradient(135deg, var(--gold-soft), #fff);
+      border-color: rgba(184, 138, 59, 0.35);
+    }
+
+    .section-intro {
+      margin: 10px 0 22px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .overview-grid {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      margin-bottom: 24px;
+    }
+
+    .overview-item {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: linear-gradient(180deg, #fff, #fbfdff);
+    }
+
+    .overview-item dt {
+      margin: 0 0 8px;
+      color: var(--brown);
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+
+    .overview-item dd {
+      margin: 0;
+      color: var(--navy);
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    .content-columns {
+      display: grid;
+      grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .card {
+      padding: 24px;
+    }
+
+    .card-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .card-title::before {
+      content: "";
+      width: 6px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: #fff;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+      background: #fff;
+    }
+
+    caption {
+      padding: 14px 16px;
+      color: var(--navy);
+      font-weight: 800;
+      text-align: left;
+      background: #f8fbfd;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th,
+    td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    thead th {
+      color: #fff;
+      background: var(--navy);
+      font-size: 0.95rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #fbfdff;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .overview-table th {
+      width: 34%;
+      color: var(--navy);
+      background: var(--sky);
+    }
+
+    .overview-table td,
+    .overview-table th {
+      border-bottom: 1px solid #c9d7e2;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .timeline li {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 14px;
+      align-items: start;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: #fbfdff;
+    }
+
+    .time {
+      color: var(--brown);
+      font-weight: 900;
+    }
+
+    .timeline strong {
+      display: block;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .curriculum-card {
+      margin-top: 22px;
+      padding: 24px;
+      border: 1px solid rgba(184, 138, 59, 0.35);
+      border-radius: var(--radius-lg);
+      background:
+        linear-gradient(180deg, rgba(243, 231, 207, 0.36), rgba(255, 255, 255, 0.88)),
+        #fff;
+    }
+
+    .curriculum-frame {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 360px;
+      margin: 18px 0 0;
+      padding: 18px;
+      border: 2px dashed rgba(122, 87, 56, 0.34);
+      border-radius: var(--radius-md);
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.82), rgba(220, 238, 248, 0.32));
+      overflow: hidden;
+    }
+
+    .curriculum-frame img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      min-height: 220px;
+      object-fit: contain;
+      color: var(--muted);
+      text-align: center;
+      font-weight: 700;
+    }
+
+    .note {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .roster-summary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .summary-card {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: #fff;
+    }
+
+    .summary-card strong {
+      display: block;
+      color: var(--brown);
+      font-size: 0.86rem;
+      margin-bottom: 4px;
+    }
+
+    .summary-card span {
+      color: var(--navy);
+      font-size: 1.35rem;
+      font-weight: 900;
+    }
+
+    .roster-table {
+      min-width: 720px;
+    }
+
+    .roster-table th:first-child,
+    .roster-table td:first-child {
+      width: 72px;
+      text-align: center;
+    }
+
+    .roster-table th:last-child,
+    .roster-table td:last-child {
+      width: 90px;
+      text-align: center;
+    }
+
+    .survey-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 20px;
+      align-items: end;
+      padding: 26px;
+      margin-bottom: 22px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, var(--sky), #fff 62%, var(--gold-soft));
+      border: 1px solid var(--line);
+    }
+
+    .respondent {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      min-width: 430px;
+    }
+
+    .line-field {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 8px;
+      align-items: end;
+      color: var(--navy);
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .blank-line {
+      display: inline-block;
+      min-width: 100px;
+      height: 1.6em;
+      border-bottom: 1px solid var(--ink);
+    }
+
+    .survey-form {
+      display: grid;
+      gap: 18px;
+    }
+
+    fieldset {
+      margin: 0;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: #fff;
+    }
+
+    legend {
+      padding: 0 8px;
+      color: var(--navy);
+      font-weight: 900;
+    }
+
+    .choices {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .choice {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: #fbfdff;
+      color: var(--ink);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin: 0;
+      accent-color: var(--navy);
+      flex: 0 0 auto;
+    }
+
+    .opinion-area {
+      margin-top: 16px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background:
+        repeating-linear-gradient(
+          to bottom,
+          #fff,
+          #fff 35px,
+          #d8e1ea 36px
+        );
+      min-height: 170px;
+    }
+
+    .footer-note {
+      margin-top: 22px;
+      padding: 16px 18px;
+      border-left: 5px solid var(--gold);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      background: rgba(243, 231, 207, 0.45);
+      color: var(--brown);
+      font-weight: 800;
+    }
+
+    @media (max-width: 980px) {
+      .document {
+        width: min(100% - 28px, 900px);
+        padding-top: 24px;
+      }
+
+      .page {
+        padding: 30px 24px;
+      }
+
+      .hero,
+      .content-columns,
+      .survey-header {
+        grid-template-columns: 1fr;
+      }
+
+      .overview-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .respondent {
+        min-width: 0;
+      }
+
+      .choices {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      body {
+        line-height: 1.58;
+      }
+
+      .document {
+        width: 100%;
+        padding: 0;
+      }
+
+      .page {
+        margin: 0;
+        padding: 28px 18px 34px;
+        border-radius: 0;
+        border-left: 0;
+        border-right: 0;
+      }
+
+      .page-header {
+        flex-direction: column-reverse;
+        gap: 14px;
+      }
+
+      .page-label {
+        min-width: auto;
+      }
+
+      .hero-main {
+        padding: 28px 22px;
+      }
+
+      .overview-grid,
+      .roster-summary,
+      .respondent,
+      .choices {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline li {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .card,
+      .info-card,
+      fieldset,
+      .survey-header {
+        padding: 18px;
+      }
+
+      .curriculum-frame {
+        min-height: 260px;
+      }
+
+      table {
+        min-width: 620px;
+      }
+
+      .overview-table {
+        min-width: 520px;
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 12mm;
+      }
+
+      * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      html,
+      body {
+        width: 210mm;
+        background: #fff;
+      }
+
+      body {
+        color: #111827;
+        font-size: 10.5pt;
+        line-height: 1.45;
+      }
+
+      .document {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+
+      .page {
+        min-height: auto;
+        margin: 0;
+        padding: 10mm;
+        border: 1px solid #d1d5db;
+        border-radius: 0;
+        box-shadow: none;
+        background: #fff;
+        page-break-after: always;
+        break-after: page;
+        overflow: visible;
+      }
+
+      .page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      .page::before {
+        height: 4px;
+      }
+
+      .hero {
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 12px;
+        margin-bottom: 14px;
+      }
+
+      .hero-main {
+        padding: 16px;
+        background: #17324d;
+      }
+
+      h1 {
+        font-size: 28pt;
+      }
+
+      h2 {
+        font-size: 18pt;
+      }
+
+      h3 {
+        font-size: 12.5pt;
+      }
+
+      .page-header {
+        margin-bottom: 14px;
+      }
+
+      .overview-grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+
+      .overview-item,
+      .card,
+      .info-card,
+      .summary-card,
+      fieldset,
+      .survey-header,
+      .curriculum-card {
+        box-shadow: none;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .content-columns {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 12px;
+      }
+
+      .card,
+      .info-card,
+      .curriculum-card,
+      fieldset,
+      .survey-header {
+        padding: 12px;
+      }
+
+      .curriculum-frame {
+        min-height: 250px;
+        padding: 8px;
+      }
+
+      .table-wrap {
+        overflow: visible;
+      }
+
+      table {
+        min-width: 0;
+        font-size: 9.5pt;
+      }
+
+      th,
+      td {
+        padding: 7px 8px;
+      }
+
+      caption {
+        padding: 8px;
+      }
+
+      .roster-summary {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+
+      .survey-header {
+        grid-template-columns: 1fr;
+      }
+
+      .respondent {
+        min-width: 0;
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .choices {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 6px;
+      }
+
+      .choice {
+        min-height: 30px;
+        padding: 5px 6px;
+        font-size: 9pt;
+      }
+
+      input[type="checkbox"] {
+        width: 13px;
+        height: 13px;
+      }
+
+      .opinion-area {
+        min-height: 115px;
+      }
+
+      .footer-note {
+        margin-top: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="document">
+    <section class="page" aria-labelledby="page1-title">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">Corporate Training Guide</p>
+          <h2 id="page1-title">커리큘럼</h2>
+        </div>
+        <span class="page-label">1Page</span>
+      </header>
+
+      <div class="hero" aria-labelledby="training-title">
+        <div class="hero-main">
+          <p class="eyebrow">소담반상 교육 안내</p>
+          <h1 id="training-title">소담반상 코너특화교육</h1>
+          <p class="hero-desc">정갈하고 따뜻한 한식 브랜드 경험을 바탕으로 코너 운영 이해도와 현장 적용 역량을 높이기 위한 기업 교육 과정입니다.</p>
+        </div>
+
+        <aside class="hero-side" aria-label="핵심 교육 정보">
+          <div class="info-card highlight">
+            <strong>교육 일시</strong>
+            <span>2026.06.25</span>
+          </div>
+          <div class="info-card">
+            <strong>교육 시간</strong>
+            <span>10:00 ~ 18:00</span>
+          </div>
+          <div class="info-card">
+            <strong>교육 장소</strong>
+            <span>LOTTE GRS Academy</span>
+          </div>
+        </aside>
+      </div>
+
+      <dl class="overview-grid">
+        <div class="overview-item">
+          <dt>교육명</dt>
+          <dd>소담반상 코너특화교육</dd>
+        </div>
+        <div class="overview-item">
+          <dt>일시</dt>
+          <dd>2026.06.25</dd>
+        </div>
+        <div class="overview-item">
+          <dt>장소</dt>
+          <dd>LOTTE GRS Academy</dd>
+        </div>
+        <div class="overview-item">
+          <dt>시간</dt>
+          <dd>10:00 ~ 18:00</dd>
+        </div>
+        <div class="overview-item">
+          <dt>커리큘럼</dt>
+          <dd>이미지 삽입, png 파일</dd>
+        </div>
+      </dl>
+
+      <div class="content-columns">
+        <article class="card">
+          <div class="card-title">
+            <h3>교육 개요</h3>
+          </div>
+          <div class="table-wrap">
+            <table class="overview-table">
+              <caption>소담반상 코너특화교육 교육 개요</caption>
+              <tbody>
+                <tr>
+                  <th scope="row">교육명</th>
+                  <td>소담반상 코너특화교육</td>
+                </tr>
+                <tr>
+                  <th scope="row">일시</th>
+                  <td>2026.06.25</td>
+                </tr>
+                <tr>
+                  <th scope="row">장소</th>
+                  <td>LOTTE GRS Academy</td>
+                </tr>
+                <tr>
+                  <th scope="row">시간</th>
+                  <td>10:00 ~ 18:00</td>
+                </tr>
+                <tr>
+                  <th scope="row">커리큘럼</th>
+                  <td>이미지 삽입, png 파일</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-title">
+            <h3>교육 일정</h3>
+          </div>
+          <ul class="timeline" aria-label="교육 일정">
+            <li>
+              <span class="time">10:00</span>
+              <div>
+                <strong>교육 시작</strong>
+                <p>참석 확인 및 소담반상 코너특화교육 과정 안내</p>
+              </div>
+            </li>
+            <li>
+              <span class="time">10:00 ~ 18:00</span>
+              <div>
+                <strong>본 교육 진행</strong>
+                <p>커리큘럼에 따라 코너 운영 이해, 현장 적용 포인트, 품질 관리 중심 교육 진행</p>
+              </div>
+            </li>
+            <li>
+              <span class="time">18:00</span>
+              <div>
+                <strong>교육 종료</strong>
+                <p>학습 내용 정리 및 만족도 설문 작성</p>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </div>
+
+      <article class="curriculum-card">
+        <div class="card-title">
+          <h3>커리큘럼 이미지</h3>
+        </div>
+        <p class="section-intro">추후 제공되는 PNG 파일을 같은 폴더에 저장하면 아래 영역에 커리큘럼 이미지가 표시됩니다.</p>
+        <figure class="curriculum-frame">
+          <img src="curriculum.png" alt="소담반상 코너특화교육 커리큘럼">
+        </figure>
+        <p class="note">파일명: curriculum.png</p>
+      </article>
+    </section>
+
+    <section class="page" aria-labelledby="page2-title">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">Training Participants</p>
+          <h2 id="page2-title">교육 대상자 명단</h2>
+          <p class="section-intro">소담반상 코너특화교육 참석 대상자 명단입니다.</p>
+        </div>
+        <span class="page-label">2Page</span>
+      </header>
+
+      <div class="roster-summary" aria-label="명단 요약">
+        <div class="summary-card">
+          <strong>교육명</strong>
+          <span>소담반상 코너특화교육</span>
+        </div>
+        <div class="summary-card">
+          <strong>교육일</strong>
+          <span>2026.06.25</span>
+        </div>
+        <div class="summary-card">
+          <strong>대상 인원</strong>
+          <span>13명</span>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="roster-table">
+          <caption>소담반상 코너특화교육 대상자 명단</caption>
+          <thead>
+            <tr>
+              <th scope="col">no.</th>
+              <th scope="col">소속(점포명)</th>
+              <th scope="col">이름</th>
+              <th scope="col">성별</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>하이네켄 인천공항 T2 A/S점</td>
+              <td>전지웅</td>
+              <td>남</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>복주걱 롯데몰 광명점</td>
+              <td>박성연</td>
+              <td>여</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>플레이팅 인천공항 T1점</td>
+              <td>구서영</td>
+              <td>여</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>플레이팅 인천공항 T1점</td>
+              <td>염지혜</td>
+              <td>여</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>플레이팅 인천공항 T2서편점</td>
+              <td>김다민</td>
+              <td>여</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>플레이팅 강동경희대병원점</td>
+              <td>배서연</td>
+              <td>여</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>플레이팅 강동경희대병원점</td>
+              <td>배장원</td>
+              <td>남</td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>플레이팅 롯데월드부산점</td>
+              <td>김민서</td>
+              <td>여</td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td>하이네켄 김해공항 국내선2F점</td>
+              <td>강지우</td>
+              <td>여</td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td>하아네켄 김해공항 국제선점</td>
+              <td>윤지수</td>
+              <td>여</td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td>하이네켄 김해공항 국내선2F점</td>
+              <td>임대호</td>
+              <td>남</td>
+            </tr>
+            <tr>
+              <td>12</td>
+              <td>플레이팅 김포공항점</td>
+              <td>이재민</td>
+              <td>남</td>
+            </tr>
+            <tr>
+              <td>13</td>
+              <td>플레이팅 제주대병원</td>
+              <td>정혜미</td>
+              <td>여</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="page" aria-labelledby="page3-title">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">Training Survey</p>
+          <h2 id="page3-title">소담반상 코너특화교육 만족도 설문</h2>
+        </div>
+        <span class="page-label">3Page</span>
+      </header>
+
+      <div class="survey-header">
+        <div>
+          <h3>설문 안내</h3>
+          <p class="section-intro">교육 품질 향상과 현장 적용도 강화를 위해 설문에 응답해 주세요.</p>
+        </div>
+        <div class="respondent" aria-label="응답자 정보">
+          <div class="line-field">
+            <span>소속</span>
+            <span class="blank-line" aria-hidden="true"></span>
+          </div>
+          <div class="line-field">
+            <span>이름</span>
+            <span class="blank-line" aria-hidden="true"></span>
+          </div>
+          <div class="line-field">
+            <span>일자</span>
+            <span class="blank-line" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+
+      <form class="survey-form" aria-label="소담반상 코너특화교육 만족도 설문">
+        <fieldset>
+          <legend>1. 교육 내용은 소담반상 코너 운영 이해에 도움이 되었습니까?</legend>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="q1" value="매우 만족"> 매우 만족</label>
+            <label class="choice"><input type="checkbox" name="q1" value="만족"> 만족</label>
+            <label class="choice"><input type="checkbox" name="q1" value="보통"> 보통</label>
+            <label class="choice"><input type="checkbox" name="q1" value="미흡"> 미흡</label>
+            <label class="choice"><input type="checkbox" name="q1" value="매우 미흡"> 매우 미흡</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. 교육에서 다룬 내용은 실제 점포 운영에 적용 가능하다고 느꼈습니까?</legend>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="q2" value="매우 그렇다"> 매우 그렇다</label>
+            <label class="choice"><input type="checkbox" name="q2" value="그렇다"> 그렇다</label>
+            <label class="choice"><input type="checkbox" name="q2" value="보통"> 보통</label>
+            <label class="choice"><input type="checkbox" name="q2" value="그렇지 않다"> 그렇지 않다</label>
+            <label class="choice"><input type="checkbox" name="q2" value="전혀 그렇지 않다"> 전혀 그렇지 않다</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>3. 강사의 설명과 전달 방식은 이해하기 쉬웠습니까?</legend>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="q3" value="매우 만족"> 매우 만족</label>
+            <label class="choice"><input type="checkbox" name="q3" value="만족"> 만족</label>
+            <label class="choice"><input type="checkbox" name="q3" value="보통"> 보통</label>
+            <label class="choice"><input type="checkbox" name="q3" value="미흡"> 미흡</label>
+            <label class="choice"><input type="checkbox" name="q3" value="매우 미흡"> 매우 미흡</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>4. 교육 시간과 구성은 적절했습니까?</legend>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="q4" value="매우 적절"> 매우 적절</label>
+            <label class="choice"><input type="checkbox" name="q4" value="적절"> 적절</label>
+            <label class="choice"><input type="checkbox" name="q4" value="보통"> 보통</label>
+            <label class="choice"><input type="checkbox" name="q4" value="부족"> 부족</label>
+            <label class="choice"><input type="checkbox" name="q4" value="매우 부족"> 매우 부족</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>5. 교육 장소와 환경에 만족하셨습니까?</legend>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="q5" value="매우 만족"> 매우 만족</label>
+            <label class="choice"><input type="checkbox" name="q5" value="만족"> 만족</label>
+            <label class="choice"><input type="checkbox" name="q5" value="보통"> 보통</label>
+            <label class="choice"><input type="checkbox" name="q5" value="미흡"> 미흡</label>
+            <label class="choice"><input type="checkbox" name="q5" value="매우 미흡"> 매우 미흡</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>6. 향후 추가로 배우고 싶은 내용이나 개선 의견을 작성해 주세요.</legend>
+          <div class="opinion-area" aria-label="자유 의견 작성 영역"></div>
+        </fieldset>
+      </form>
+
+      <p class="footer-note">소중한 의견은 향후 교육 품질 개선과 현장 적용도 강화를 위해 활용됩니다.</p>
+    </section>
+  </main>
+</body>
+</html>
+```
